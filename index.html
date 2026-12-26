@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Srikanth Sampathi | Software Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            950: '#070b14',
+                            900: '#0b1120',
+                            800: '#131d33',
+                            700: '#1e2c4a',
+                        },
+                        gold: {
+                            400: '#e5c158',
+                            500: '#d4af37',
+                            600: '#b59224',
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+
+<body class="bg-navy-950 text-slate-200 font-sans antialiased selection:bg-gold-500/30 selection:text-gold-400">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-navy-950/90 backdrop-blur-md border-b border-slate-800/70">
+        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#home" class="font-serif text-xl font-bold tracking-wide text-white">
+                SS<span class="text-gold-500">.</span>
+            </a>
+
+            <!-- Desktop Nav (visible at 768px and up) -->
+            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-gold-400 transition">About</a>
+                <a href="#skills" class="hover:text-gold-400 transition">Skills</a>
+                <a href="#projects" class="hover:text-gold-400 transition">Projects</a>
+                <a href="#experience" class="hover:text-gold-400 transition">Experience</a>
+                <a href="#contact"
+                    class="px-4 py-1.5 rounded border border-gold-500/60 text-gold-400 hover:bg-gold-500 hover:text-navy-950 transition">
+                    Contact
+                </a>
+            </nav>
+
+            <!-- Mobile Hamburger Button (visible below 768px) -->
+            <button id="menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+                class="md:hidden inline-flex items-center justify-center p-2 rounded text-slate-200 hover:text-gold-400 focus:outline-none">
+                <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+                <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <nav id="mobile-menu"
+            class="hidden md:hidden bg-navy-900 border-b border-slate-800 px-6 py-4 space-y-2 text-base font-medium text-slate-200">
+            <a href="#about" class="block py-2 hover:text-gold-400 transition">About</a>
+            <a href="#skills" class="block py-2 hover:text-gold-400 transition">Skills</a>
+            <a href="#projects" class="block py-2 hover:text-gold-400 transition">Projects</a>
+            <a href="#experience" class="block py-2 hover:text-gold-400 transition">Experience</a>
+            <a href="#contact"
+                class="block text-center mt-3 px-4 py-2.5 rounded border border-gold-500/60 text-gold-400 hover:bg-gold-500 hover:text-navy-950 transition">
+                Contact
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="pt-36 pb-24 px-6 scroll-mt-16">
+            <div class="max-w-5xl mx-auto">
+                <p class="text-gold-400 font-medium tracking-widest uppercase text-xs mb-4">
+                    Software Engineer &bull; Backend &bull; Distributed Systems &bull; GenAI
+                </p>
+                <h1 class="font-serif text-4xl sm:text-6xl font-bold text-white leading-tight mb-6">
+                    Srikanth Sampathi
+                </h1>
+                <p class="text-slate-400 text-lg sm:text-xl max-w-2xl leading-relaxed mb-10">
+                    I architect scalable backend platforms, resilient distributed systems, and production-grade
+                    Generative AI &amp; Agentic workflows using Python, FastAPI, LLMs, and modern web technologies.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#projects"
+                        class="px-6 py-3 rounded bg-gold-500 text-navy-950 font-semibold text-sm hover:bg-gold-400 transition shadow-lg shadow-gold-500/10">
+                        View Projects
+                    </a>
+                    <a href="#contact"
+                        class="px-6 py-3 rounded border border-slate-700 text-slate-200 font-medium text-sm hover:border-gold-500/60 hover:text-gold-400 transition">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 px-6 border-t border-slate-800/60 scroll-mt-16">
+            <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-10">
+                <div>
+                    <h2 class="font-serif text-3xl font-bold text-white mb-2">About Me</h2>
+                    <div class="w-12 h-0.5 bg-gold-500"></div>
+                </div>
+                <div class="md:col-span-2 space-y-4 text-slate-300 leading-relaxed">
+                    <p>
+                        I'm a Software Engineer focused on building reliable, high-throughput backend services and
+                        end-to-end full-stack applications. My core strength lies in combining sound
+                        <span class="text-white font-medium">System Design</span> and
+                        <span class="text-white font-medium">Distributed Systems</span> principles with modern AI
+                        engineering.
+                    </p>
+                    <p>
+                        From designing event-driven architectures with RabbitMQ and Redis to shipping evaluated
+                        <span class="text-white font-medium">RAG</span> pipelines,
+                        <span class="text-white font-medium">Agentic AI</span> systems, and
+                        <span class="text-white font-medium">MCP</span> integrations, I enjoy turning complex
+                        engineering problems into clean, maintainable software.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="py-20 px-6 border-t border-slate-800/60 bg-navy-900/40 scroll-mt-16">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="font-serif text-3xl font-bold text-white mb-2">Technical Expertise</h2>
+                <div class="w-12 h-0.5 bg-gold-500 mb-10"></div>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="p-6 rounded-xl bg-navy-900 border border-slate-800 hover:border-gold-500/40 transition">
+                        <h3 class="text-gold-400 font-semibold text-sm uppercase tracking-wider mb-4">
+                            Backend &amp; System Design
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">Python</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">FastAPI</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">Distributed
+                                Systems</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">System
+                                Design</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">RabbitMQ</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">Redis</span>
+                        </div>
+                    </div>
+
+                    <div class="p-6 rounded-xl bg-navy-900 border border-slate-800 hover:border-gold-500/40 transition">
+                        <h3 class="text-gold-400 font-semibold text-sm uppercase tracking-wider mb-4">
+                            Generative &amp; Agentic AI
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">Gen
+                                AI</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">LLMs</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">Agentic
+                                AI</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">RAG</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">MCP</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">Evals</span>
+                        </div>
+                    </div>
+
+                    <div class="p-6 rounded-xl bg-navy-900 border border-slate-800 hover:border-gold-500/40 transition">
+                        <h3 class="text-gold-400 font-semibold text-sm uppercase tracking-wider mb-4">
+                            Full-Stack Web
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">JavaScript</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">React
+                                JS</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">Node
+                                JS</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">Express
+                                JS</span>
+                        </div>
+                    </div>
+
+                    <div class="p-6 rounded-xl bg-navy-900 border border-slate-800 hover:border-gold-500/40 transition">
+                        <h3 class="text-gold-400 font-semibold text-sm uppercase tracking-wider mb-4">
+                            Data &amp; Storage
+                        </h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">PostgreSQL</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">MongoDB</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">SQLite</span>
+                            <span
+                                class="px-3 py-1 text-xs rounded-full bg-navy-800 border border-slate-700 text-slate-200">Redis</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 px-6 border-t border-slate-800/60 scroll-mt-16">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="font-serif text-3xl font-bold text-white mb-2">Featured Projects</h2>
+                <div class="w-12 h-0.5 bg-gold-500 mb-10"></div>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <article
+                        class="flex flex-col justify-between p-6 rounded-xl bg-navy-900 border border-slate-800 hover:border-gold-500/50 transition">
+                        <div>
+                            <h3 class="text-lg font-semibold text-white mb-2">docrag</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                                Document Retrieval-Augmented Generation (RAG) pipeline built for accurate, grounded
+                                Q&amp;A.
+                            </p>
+                            <p class="text-xs text-gold-400/90 mb-5">Python &bull; RAG &bull; LLMs</p>
+                        </div>
+                        <a href="https://github.com/SAMPATHI-SRIKANTH/docrag" target="_blank" rel="noreferrer"
+                            class="text-sm font-medium text-slate-200 hover:text-gold-400 transition">
+                            View on GitHub &rarr;
+                        </a>
+                    </article>
+
+                    <article
+                        class="flex flex-col justify-between p-6 rounded-xl bg-navy-900 border border-slate-800 hover:border-gold-500/50 transition">
+                        <div>
+                            <h3 class="text-lg font-semibold text-white mb-2">Exploding Kitten Game</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                                Full-stack multiplayer card game with separate frontend and backend services.
+                            </p>
+                            <p class="text-xs text-gold-400/90 mb-5">React JS &bull; Node JS &bull; Express JS</p>
+                        </div>
+                        <a href="https://github.com/SAMPATHI-SRIKANTH/exploding-kitten-game" target="_blank"
+                            rel="noreferrer" class="text-sm font-medium text-slate-200 hover:text-gold-400 transition">
+                            View on GitHub &rarr;
+                        </a>
+                    </article>
+
+                    <article
+                        class="flex flex-col justify-between p-6 rounded-xl bg-navy-900 border border-slate-800 hover:border-gold-500/50 transition">
+                        <div>
+                            <h3 class="text-lg font-semibold text-white mb-2">Swivl Recipe API</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                                RESTful backend API designed for clean resource management and fast query performance.
+                            </p>
+                            <p class="text-xs text-gold-400/90 mb-5">Backend &bull; REST API &bull; Database</p>
+                        </div>
+                        <a href="https://github.com/SAMPATHI-SRIKANTH/swivl-recipe-api" target="_blank" rel="noreferrer"
+                            class="text-sm font-medium text-slate-200 hover:text-gold-400 transition">
+                            View on GitHub &rarr;
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-20 px-6 border-t border-slate-800/60 bg-navy-900/40 scroll-mt-16">
+            <div class="max-w-5xl mx-auto">
+                <h2 class="font-serif text-3xl font-bold text-white mb-2">Experience</h2>
+                <div class="w-12 h-0.5 bg-gold-500 mb-10"></div>
+
+                <div class="space-y-8 border-l border-slate-700 pl-6">
+                    <div class="relative">
+                        <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-gold-500"></span>
+                        <h3 class="text-lg font-semibold text-white">Software Engineer</h3>
+                        <p class="text-sm text-gold-400 mb-2">Company Name &bull; Present</p>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Replace this with your role highlights—such as backend APIs built with FastAPI/Python,
+                            distributed messaging pipelines, PostgreSQL optimization, or production GenAI features.
+                        </p>
+                    </div>
+                    <div class="relative">
+                        <span class="absolute -left-[31px] top-1.5 w-3 h-3 rounded-full bg-slate-600"></span>
+                        <h3 class="text-lg font-semibold text-white">Previous Role / Project</h3>
+                        <p class="text-sm text-slate-400 mb-2">Company Name &bull; Year &ndash; Year</p>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Add key achievements, measurable impact, and technologies used (React, Node.js, Redis,
+                            etc.).
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 px-6 border-t border-slate-800/60 scroll-mt-16">
+            <div class="max-w-5xl mx-auto text-center">
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4">Let's Connect</h2>
+                <p class="text-slate-400 max-w-xl mx-auto mb-8">
+                    Open to discussing software engineering roles, distributed systems, and Generative AI projects.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="mailto:your.email@example.com"
+                        class="px-6 py-3 rounded bg-gold-500 text-navy-950 font-semibold text-sm hover:bg-gold-400 transition">
+                        Email Me
+                    </a>
+                    <a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank" rel="noreferrer"
+                        class="px-6 py-3 rounded border border-slate-700 text-slate-200 text-sm hover:border-gold-500/60 hover:text-gold-400 transition">
+                        LinkedIn
+                    </a>
+                    <a href="https://github.com/SAMPATHI-SRIKANTH" target="_blank" rel="noreferrer"
+                        class="px-6 py-3 rounded border border-slate-700 text-slate-200 text-sm hover:border-gold-500/60 hover:text-gold-400 transition">
+                        GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8 px-6 border-t border-slate-800/70 text-center text-xs text-slate-500">
+        &copy; 2026 Srikanth Sampathi. Hosted on GitHub Pages.
+    </footer>
+
+    <!-- Mobile Menu & Smooth Scroll Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuBtn = document.getElementById('menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const iconOpen = document.getElementById('icon-open');
+            const iconClose = document.getElementById('icon-close');
+
+            function setMenu(open) {
+                if (!mobileMenu || !iconOpen || !iconClose || !menuBtn) return;
+                mobileMenu.classList.toggle('hidden', !open);
+                iconOpen.classList.toggle('hidden', open);
+                iconClose.classList.toggle('hidden', !open);
+                menuBtn.setAttribute('aria-expanded', String(open));
+            }
+
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener('click', () => {
+                    setMenu(mobileMenu.classList.contains('hidden'));
+                });
+            }
+
+            document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+                anchor.addEventListener('click', (e) => {
+                    const targetId = anchor.getAttribute('href');
+                    const target = document.querySelector(targetId);
+                    if (target) {
+                        e.preventDefault();
+                        setMenu(false);
+                        const headerOffset = 64;
+                        const top = target.getBoundingClientRect().top + window.scrollY - headerOffset;
+                        window.scrollTo({ top, behavior: 'smooth' });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
